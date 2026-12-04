@@ -1,0 +1,110 @@
+{
+  "title": "CS Fundamentals — OS, DBMS, Computer Networks, OOP Q&A",
+  "company": "",
+  "role": "",
+  "topic": "cs_fundamentals",
+  "year": 2024,
+  "sourceType": "cs_fundamentals",
+  "sections": [
+    {
+      "subject": "Operating Systems",
+      "questions": [
+        {
+          "q": "What is a process? How is it different from a program?",
+          "a": "A program is a passive set of instructions stored on disk. A process is an active execution instance of a program, with its own memory space, stack, heap, and CPU registers. A program becomes a process when loaded into memory by the OS."
+        },
+        {
+          "q": "What are the different states of a process?",
+          "a": "New → Ready → Running → Waiting/Blocked → Terminated. A process in the Running state is executing on CPU. It moves to Waiting when it requests I/O, then back to Ready when I/O completes. A scheduler picks from Ready queue."
+        },
+        {
+          "q": "What is a deadlock? State the four necessary conditions.",
+          "a": "Deadlock: two or more processes permanently waiting for resources held by each other. Four conditions (Coffman): (1) Mutual Exclusion, (2) Hold and Wait, (3) No Preemption, (4) Circular Wait. All four must hold simultaneously."
+        },
+        {
+          "q": "What is virtual memory and paging?",
+          "a": "Virtual memory allows processes to use more memory than physically available by using disk as overflow. Paging divides logical memory into fixed-size pages and physical memory into frames. The page table maps virtual page numbers to frame numbers. Page faults occur when the required page is not in RAM."
+        },
+        {
+          "q": "Difference between mutex and semaphore.",
+          "a": "Mutex: binary lock, only the thread that acquired it can release it — used for mutual exclusion. Semaphore: integer counter, can be signaled by any thread — used for signaling between threads. Binary semaphore ≈ mutex, but with different ownership semantics."
+        }
+      ]
+    },
+    {
+      "subject": "Database Management Systems",
+      "questions": [
+        {
+          "q": "What are the ACID properties?",
+          "a": "Atomicity: transaction is all-or-nothing. Consistency: DB moves from one valid state to another. Isolation: concurrent transactions don't see each other's intermediate state. Durability: committed transactions survive system failures (written to persistent storage)."
+        },
+        {
+          "q": "Explain normalization and its normal forms.",
+          "a": "Normalization eliminates redundancy and anomalies. 1NF: atomic values, no repeating groups. 2NF: in 1NF + no partial dependencies (every non-key attribute depends on the full PK). 3NF: in 2NF + no transitive dependencies. BCNF: every determinant is a candidate key. Higher forms (4NF, 5NF) deal with multi-valued and join dependencies."
+        },
+        {
+          "q": "What are SQL joins? Explain with an example.",
+          "a": "INNER JOIN: returns rows where both tables have matching keys. LEFT JOIN: all rows from left + matched rows from right (NULL if no match). RIGHT JOIN: opposite. FULL OUTER JOIN: all rows from both, NULL where unmatched. Example: SELECT e.name, d.dept_name FROM employees e INNER JOIN departments d ON e.dept_id = d.id;"
+        },
+        {
+          "q": "What is indexing? What types of indexes exist?",
+          "a": "An index is a data structure (B-tree, hash) that speeds up row lookups by creating a fast lookup key. Types: Primary index (on PK), Secondary index (on non-key fields), Clustered index (physical data order matches index order), Non-clustered index (separate structure with pointers to rows). Indexes speed reads but slow writes."
+        },
+        {
+          "q": "Difference between DELETE, TRUNCATE, and DROP.",
+          "a": "DELETE: DML, removes specific rows with WHERE clause, logged, can be rolled back. TRUNCATE: DDL, removes all rows instantly, minimal logging, typically cannot be rolled back. DROP: DDL, removes the entire table structure and data permanently."
+        }
+      ]
+    },
+    {
+      "subject": "Computer Networks",
+      "questions": [
+        {
+          "q": "What is the OSI model? Name all 7 layers.",
+          "a": "Open Systems Interconnection model: 7. Application (HTTP, FTP), 6. Presentation (encryption, compression), 5. Session (session management), 4. Transport (TCP/UDP, port numbers), 3. Network (IP, routing), 2. Data Link (MAC, Ethernet frames), 1. Physical (bits, cables). Mnemonic: All People Seem To Need Data Processing."
+        },
+        {
+          "q": "Difference between TCP and UDP.",
+          "a": "TCP: connection-oriented (3-way handshake), reliable, ordered, error-checked, flow control. Used for HTTP, email, file transfer. UDP: connectionless, unreliable, no ordering guarantee, low overhead, fast. Used for DNS, video streaming, VoIP, gaming."
+        },
+        {
+          "q": "What is DNS and how does it work?",
+          "a": "Domain Name System translates domain names (google.com) to IP addresses. Steps: (1) Check local cache. (2) Query recursive resolver (ISP). (3) Resolver queries root nameserver. (4) Root refers to TLD nameserver (.com). (5) TLD refers to authoritative nameserver. (6) Returns IP. Result cached with TTL."
+        },
+        {
+          "q": "What is the difference between HTTP and HTTPS?",
+          "a": "HTTP: HyperText Transfer Protocol, plaintext transmission, port 80, no security. HTTPS: HTTP over TLS/SSL, encrypted, authenticated via digital certificates, port 443. HTTPS prevents man-in-the-middle attacks and ensures data confidentiality and integrity."
+        },
+        {
+          "q": "What is subnetting? What is a subnet mask?",
+          "a": "Subnetting divides a large network into smaller sub-networks to improve efficiency and security. Subnet mask separates network bits from host bits. E.g., 255.255.255.0 (/24) means 24 network bits and 8 host bits → 256 addresses (254 usable). CIDR notation: 192.168.1.0/24."
+        }
+      ]
+    },
+    {
+      "subject": "Object-Oriented Programming",
+      "questions": [
+        {
+          "q": "What are the four pillars of OOP? Explain with examples.",
+          "a": "Encapsulation: bundling data and methods; hiding internals via private fields. Abstraction: exposing only essential features (e.g., ATM interface hides banking internals). Inheritance: child class inherits parent's properties/methods (is-a relationship). Polymorphism: same method name, different behavior (overloading = compile-time, overriding = runtime)."
+        },
+        {
+          "q": "What is the difference between an abstract class and an interface?",
+          "a": "Abstract class: can have concrete + abstract methods, constructors, fields. A class can extend only one. Interface (Java 8+): can have default and static methods. A class can implement multiple interfaces. Use abstract class for shared base implementation; use interface for capability contracts."
+        },
+        {
+          "q": "What is method overloading vs method overriding?",
+          "a": "Overloading (compile-time/static polymorphism): same method name, different parameter lists in the same class. Overriding (runtime/dynamic polymorphism): subclass provides a new implementation for a superclass method. @Override annotation used in Java. Uses dynamic dispatch."
+        },
+        {
+          "q": "What is the difference between composition and inheritance?",
+          "a": "Inheritance is an 'is-a' relationship (Dog is an Animal). Composition is a 'has-a' relationship (Car has an Engine). Composition is preferred for better encapsulation and flexibility — changing the Engine implementation doesn't break Car. Avoids fragile base class problem."
+        },
+        {
+          "q": "What are design patterns? Name 3 common ones.",
+          "a": "Design patterns are reusable solutions to common software design problems. 3 common: (1) Singleton — ensure only one instance of a class (e.g., logger, DB connection pool). (2) Factory — create objects without specifying exact class. (3) Observer — notify multiple subscribers on state change (e.g., event listeners, MVC)."
+        }
+      ]
+    }
+  ]
+}

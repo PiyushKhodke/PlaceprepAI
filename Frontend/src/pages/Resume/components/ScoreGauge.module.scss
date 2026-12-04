@@ -1,0 +1,87 @@
+@use '../../../styles/abstracts/variables' as v;
+@use '../../../styles/abstracts/mixins' as m;
+
+.gaugeContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 220px;
+  margin: 0 auto;
+}
+
+.svg {
+  transform: rotate(-90deg);
+  overflow: visible;
+}
+
+.bgCircle {
+  fill: none;
+  stroke: var(--border);
+  stroke-width: 11;
+}
+
+.meterCircle {
+  fill: none;
+  stroke-width: 11;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 1s cubic-bezier(0.16, 1, 0.3, 1), stroke 0.4s ease;
+}
+
+.innerContent {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.scoreVal {
+  font-size: 2.75rem;
+  font-weight: 700;
+  font-family: v.$font-sans;
+  line-height: 1;
+  color: var(--text);
+  letter-spacing: -0.03em;
+}
+
+.scoreMax {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 0.2rem;
+}
+
+.gradeBadge {
+  margin-top: v.$spacing-3;
+  padding: 0.3rem 0.85rem;
+  border-radius: v.$radius-full;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+
+  &.low {
+    background: var(--error-bg);
+    color: var(--error);
+    border: 1px solid rgba(200, 75, 75, 0.25);
+  }
+
+  &.medium {
+    background: var(--warning-bg);
+    color: var(--warning);
+    border: 1px solid rgba(199, 130, 35, 0.25);
+  }
+
+  &.high {
+    background: var(--success-bg);
+    color: var(--success);
+    border: 1px solid rgba(46, 139, 99, 0.25);
+  }
+}

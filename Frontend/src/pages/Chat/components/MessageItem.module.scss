@@ -1,0 +1,213 @@
+@use '../../../styles/abstracts/variables' as v;
+@use '../../../styles/abstracts/mixins' as m;
+
+.row {
+  display: flex;
+  gap: v.$spacing-4;
+  padding: v.$spacing-4 0;
+  max-width: 820px;
+  width: 100%;
+  margin: 0 auto;
+  animation: fadeIn 0.25s ease-out;
+
+  &.user {
+    flex-direction: row-reverse;
+
+    .bubble {
+      background: var(--primary);
+      color: #fff;
+      border-radius: v.$radius-2xl v.$radius-2xl v.$radius-sm v.$radius-2xl;
+      border: 1px solid transparent;
+
+      p {
+        color: #fff;
+      }
+    }
+  }
+
+  &.assistant {
+    .bubble {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: v.$radius-2xl v.$radius-2xl v.$radius-2xl v.$radius-sm;
+      box-shadow: v.$shadow-xs;
+    }
+  }
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  font-weight: 700;
+  flex-shrink: 0;
+
+  &.userAvatar {
+    background: var(--gradient-primary);
+    color: #fff;
+  }
+
+  &.aiAvatar {
+    background: hsl(231, 77%, 55%, 0.12);
+    border: 1px solid hsl(231, 77%, 55%, 0.25);
+    color: var(--primary);
+  }
+}
+
+.contentWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-2;
+  max-width: calc(100% - 50px);
+}
+
+.bubble {
+  padding: v.$spacing-4 v.$spacing-5;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text);
+  word-break: break-word;
+
+  p {
+    margin: 0 0 0.75rem;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  ul, ol {
+    margin: 0.5rem 0 0.75rem 1.25rem;
+    padding: 0;
+  }
+
+  li {
+    margin-bottom: 0.35rem;
+  }
+
+  code {
+    background: var(--surface-2);
+    padding: 0.15rem 0.4rem;
+    border-radius: v.$radius-sm;
+    font-family: v.$font-mono;
+    font-size: 0.85em;
+  }
+
+  pre {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    padding: v.$spacing-3 v.$spacing-4;
+    border-radius: v.$radius-lg;
+    overflow-x: auto;
+    font-family: v.$font-mono;
+    font-size: 0.88rem;
+    margin: 0.75rem 0;
+
+    code {
+      background: transparent;
+      padding: 0;
+    }
+  }
+
+  blockquote {
+    border-left: 3px solid var(--primary);
+    margin: 0.75rem 0;
+    padding-left: v.$spacing-3;
+    color: var(--text-muted);
+    font-style: italic;
+  }
+}
+
+.streamingCursor {
+  display: inline-block;
+  width: 7px;
+  height: 15px;
+  background: var(--primary);
+  vertical-align: middle;
+  margin-left: 4px;
+  animation: blink 0.8s infinite;
+}
+
+.citationsRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px dashed var(--border);
+
+  .label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    letter-spacing: 0.04em;
+    margin-right: 0.2rem;
+  }
+}
+
+.footerBar {
+  display: flex;
+  align-items: center;
+  gap: v.$spacing-3;
+  margin-top: 0.2rem;
+  padding: 0 0.25rem;
+}
+
+.feedbackGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.iconBtn {
+  background: none;
+  border: 1px solid transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 0.25rem 0.45rem;
+  border-radius: v.$radius-sm;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  transition: all v.$transition-fast;
+
+  &:hover {
+    background: var(--surface-2);
+    color: var(--text);
+  }
+
+  &.activeUp {
+    color: var(--success);
+    background: hsl(142, 71%, 45%, 0.1);
+    border-color: hsl(142, 71%, 45%, 0.3);
+  }
+
+  &.activeDown {
+    color: var(--error);
+    background: hsl(0, 84%, 60%, 0.1);
+    border-color: hsl(0, 84%, 60%, 0.3);
+  }
+}
+
+.timings {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-family: v.$font-mono;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}

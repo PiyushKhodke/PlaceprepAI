@@ -1,0 +1,73 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// _light.scss — Light theme CSS custom properties
+// ─────────────────────────────────────────────────────────────────────────────
+@use '../abstracts/variables' as v;
+
+:root,
+[data-theme='light'] {
+  // ── Brand ─────────────────────────────────────────────────────────────────
+  --primary:        #334B85;
+  --primary-hover:  #293D6E;
+  --primary-active: #203057;
+  --primary-light:  #F2F5FC;
+  --primary-subtle: #E6ECF8;
+
+  --secondary:      #7186B8;
+  --accent:         #A9B8E8;
+  --accent-hover:   #7186B8;
+
+  // ── Backgrounds ───────────────────────────────────────────────────────────
+  --bg:             #F7F8FC;
+  --bg-alt:         #F0F2F8;
+  --surface:        #FFFFFF;
+  --surface-card:   #FFFFFF;
+  --surface-alt:    #F2F4FA;
+  --surface-raised: #FFFFFF;
+
+  // ── Sidebar (clean white career-tech rail) ────────────────────────────────
+  --sidebar-bg:     #FFFFFF;
+  --sidebar-text:   #5B6475;
+  --sidebar-active: #EEF2FB;
+  --sidebar-hover:  #F7F8FC;
+
+  // ── Text ──────────────────────────────────────────────────────────────────
+  --text:           #202B3C;
+  --text-secondary: #5B6475;
+  --text-muted:     #7B8494;
+  --text-on-primary: #FFFFFF;
+  --text-on-accent:  #202B3C;
+
+  // ── Borders ───────────────────────────────────────────────────────────────
+  --border:         #E8EAF0;
+  --border-strong:  #D6DAE4;
+  --border-focus:   #334B85;
+
+  // ── Status (soft, approachable) ───────────────────────────────────────────
+  --success:        #2E8B63;
+  --warning:        #C78223;
+  --error:          #C84B4B;
+  --info:           #3B76B8;
+
+  --success-bg:     #EDF7F2;
+  --warning-bg:     #FDF6EB;
+  --error-bg:       #FDF0F0;
+  --info-bg:        #EFF5FC;
+
+  // ── Inputs ────────────────────────────────────────────────────────────────
+  --input-bg:       #FFFFFF;
+  --input-border:   #E8EAF0;
+  --input-border-focus: #334B85;
+  --input-placeholder: #9DA4B2;
+
+  // ── Shadows (subtle, restrained) ──────────────────────────────────────────
+  --shadow-card:    0 1px 2px 0 rgba(32, 43, 60, 0.04);
+  --shadow-elevated: 0 6px 18px -4px rgba(32, 43, 60, 0.08);
+
+  // ── Gradients (restrained, soft) ──────────────────────────────────────────
+  --gradient-brand: linear-gradient(135deg, #334B85, #7186B8);
+  --gradient-hero:  linear-gradient(135deg, #334B85 0%, #4E67A3 100%);
+  --gradient-subtle: linear-gradient(180deg, #F2F5FC 0%, transparent 100%);
+
+  // ── Scrollbar ─────────────────────────────────────────────────────────────
+  color-scheme: light;
+}

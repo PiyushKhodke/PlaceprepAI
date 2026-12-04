@@ -1,0 +1,24 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// _functions.scss — SCSS utility functions
+// ─────────────────────────────────────────────────────────────────────────────
+@use 'sass:math';
+
+/// Convert px to rem
+/// @param {Number} $px - pixel value
+/// @return {Number} rem value
+@function rem($px) {
+  @return math.div($px, 16) * 1rem;
+}
+
+/// Clamp a value between min and max (polyfill for CSS clamp in SCSS context)
+/// @param {Number} $min
+/// @param {Number} $val
+/// @param {Number} $max
+@function fluid($min, $val, $max) {
+  @return clamp(#{$min}, #{$val}, #{$max});
+}
+
+/// Strip the unit from a number
+@function strip-unit($number) {
+  @return math.div($number, ($number * 0 + 1));
+}

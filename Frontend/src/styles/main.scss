@@ -1,0 +1,18 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// main.scss — Global style entry point (ITCSS order)
+// Imported once in main.jsx. Uses @use / @forward only.
+// ─────────────────────────────────────────────────────────────────────────────
+
+// 1. Settings — variables (loaded via themes, not directly in components)
+@use './abstracts/variables';
+@use './abstracts/mixins';
+@use './abstracts/functions';
+
+// 2. Themes — must come before base so CSS custom props are defined first
+@use './themes/light';
+@use './themes/dark';
+
+// 3. Base — reset, typography, globals
+@use './base/reset';
+@use './base/typography';
+@use './base/globals';

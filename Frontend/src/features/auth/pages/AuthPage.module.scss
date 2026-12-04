@@ -1,0 +1,438 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// AuthPage.module.scss — Shared styles for Login / Register / Onboarding
+// ─────────────────────────────────────────────────────────────────────────────
+@use '../../../styles/abstracts/variables' as v;
+@use '../../../styles/abstracts/mixins' as m;
+
+// ── Layout ────────────────────────────────────────────────────────────────────
+.page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr;
+  background: var(--bg);
+
+  @include m.respond-to(lg) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+// ── Left panel — hero / branding ──────────────────────────────────────────────
+.hero {
+  display: none;
+  background: #334B85;
+  padding: v.$spacing-12;
+  @include m.flex-col;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+
+  @include m.respond-to(lg) {
+    display: flex;
+  }
+
+  // Subtle geometric accent instead of neon blobs
+  &::before {
+    content: '';
+    position: absolute;
+    width: 460px;
+    height: 460px;
+    border-radius: 50%;
+    background: rgba(169, 184, 232, 0.1);
+    top: -140px;
+    right: -120px;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    background: rgba(113, 134, 184, 0.12);
+    bottom: -100px;
+    left: -80px;
+  }
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    gap: v.$spacing-3;
+    z-index: 1;
+
+    &-icon {
+      width: 2.5rem;
+      height: 2.5rem;
+      background: rgba(255,255,255,0.2);
+      backdrop-filter: blur(8px);
+      border-radius: v.$radius-xl;
+      @include m.flex-center;
+      border: 1px solid rgba(255,255,255,0.3);
+
+      svg { width: 1.2rem; height: 1.2rem; color: #fff; }
+    }
+
+    &-name {
+      font-size: v.$text-xl;
+      font-weight: v.$font-weight-bold;
+      color: #fff;
+    }
+  }
+
+  &__content {
+    z-index: 1;
+    color: #fff;
+
+    h2 {
+      font-size: clamp(2rem, 3.5vw, 2.75rem);
+      font-weight: v.$font-weight-extrabold;
+      line-height: v.$line-height-tight;
+      color: #fff;
+      margin-bottom: v.$spacing-4;
+    }
+
+    p {
+      font-size: v.$text-lg;
+      color: rgba(255, 255, 255, 0.8);
+      line-height: v.$line-height-relaxed;
+      margin-bottom: 0;
+    }
+  }
+
+  &__features {
+    z-index: 1;
+    @include m.flex-col;
+    gap: v.$spacing-4;
+  }
+
+  &__feature {
+    display: flex;
+    align-items: flex-start;
+    gap: v.$spacing-3;
+    color: rgba(255, 255, 255, 0.9);
+
+    &-icon {
+      width: 2rem;
+      height: 2rem;
+      background: rgba(255,255,255,0.15);
+      border-radius: v.$radius-lg;
+      @include m.flex-center;
+      flex-shrink: 0;
+      font-size: v.$text-base;
+    }
+
+    &-text {
+      h4 {
+        font-size: v.$text-sm;
+        font-weight: v.$font-weight-semibold;
+        color: #fff;
+        margin-bottom: 2px;
+      }
+
+      p {
+        font-size: v.$text-xs;
+        color: rgba(255, 255, 255, 0.65);
+        margin-bottom: 0;
+      }
+    }
+  }
+}
+
+// ── Right panel — form ────────────────────────────────────────────────────────
+.form-panel {
+  @include m.flex-col;
+  align-items: center;
+  justify-content: center;
+  padding: v.$spacing-8 v.$spacing-6;
+  min-height: 100vh;
+
+  @include m.respond-to(md) {
+    padding: v.$spacing-12 v.$spacing-10;
+  }
+}
+
+.form-box {
+  width: 100%;
+  max-width: 440px;
+  animation: fade-up 0.4s ease both;
+
+  &__header {
+    text-align: center;
+    margin-bottom: v.$spacing-8;
+
+    h1 {
+      font-size: v.$text-3xl;
+      font-weight: v.$font-weight-extrabold;
+      color: var(--text);
+      margin-bottom: v.$spacing-2;
+    }
+
+    p {
+      font-size: v.$text-sm;
+      color: var(--text-muted);
+      margin-bottom: 0;
+    }
+  }
+}
+
+// ── Form elements ─────────────────────────────────────────────────────────────
+.form {
+  @include m.flex-col;
+  gap: v.$spacing-4;
+}
+
+.field {
+  @include m.flex-col;
+  gap: v.$spacing-2;
+
+  label {
+    font-size: v.$text-sm;
+    font-weight: v.$font-weight-medium;
+    color: var(--text-secondary);
+  }
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input {
+  width: 100%;
+  padding: v.$spacing-3 v.$spacing-4;
+  padding-left: v.$spacing-10;
+  background: var(--input-bg);
+  border: 1.5px solid var(--input-border);
+  border-radius: v.$radius-lg;
+  font-size: v.$text-sm;
+  color: var(--text);
+  transition: border-color v.$transition-fast, box-shadow v.$transition-fast;
+
+  &::placeholder { color: var(--input-placeholder); }
+
+  &:focus {
+    outline: none;
+    border-color: var(--input-border-focus);
+    box-shadow: v.$shadow-primary-glow;
+  }
+
+  &--error {
+    border-color: var(--error);
+    &:focus { box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.2); }
+  }
+}
+
+.input-icon {
+  position: absolute;
+  left: v.$spacing-3;
+  color: var(--text-muted);
+  pointer-events: none;
+  svg { width: 1rem; height: 1rem; }
+}
+
+.input-toggle {
+  position: absolute;
+  right: v.$spacing-3;
+  color: var(--text-muted);
+  transition: color v.$transition-fast;
+  padding: 2px;
+  border-radius: v.$radius-sm;
+
+  &:hover { color: var(--text); }
+  @include m.focus-ring;
+  svg { width: 1rem; height: 1rem; }
+}
+
+.field-error {
+  font-size: v.$text-xs;
+  color: var(--error);
+  display: flex;
+  align-items: center;
+  gap: v.$spacing-1;
+}
+
+.error-banner {
+  background: var(--error-bg);
+  border: 1px solid var(--error);
+  border-radius: v.$radius-lg;
+  padding: v.$spacing-3 v.$spacing-4;
+  font-size: v.$text-sm;
+  color: var(--error);
+  display: flex;
+  align-items: center;
+  gap: v.$spacing-2;
+  animation: fade-in 0.2s ease;
+}
+
+// ── Submit row ────────────────────────────────────────────────────────────────
+.submit-btn {
+  margin-top: v.$spacing-2;
+  width: 100%;
+  padding: v.$spacing-4;
+  background: var(--gradient-brand);
+  border: none;
+  border-radius: v.$radius-lg;
+  font-size: v.$text-sm;
+  font-weight: v.$font-weight-semibold;
+  color: #fff;
+  cursor: pointer;
+  transition: box-shadow v.$transition-fast, transform v.$transition-fast;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: v.$spacing-2;
+  min-height: 2.75rem;
+
+  &:hover:not(:disabled) { box-shadow: 0 4px 16px rgba(99, 102, 241, 0.45); }
+  &:active:not(:disabled) { transform: scale(0.99); }
+  &:disabled { opacity: 0.6; cursor: not-allowed; }
+
+  @include m.focus-ring;
+}
+
+.spinner {
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid rgba(255,255,255,0.4);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+// ── Footer link ───────────────────────────────────────────────────────────────
+.footer {
+  text-align: center;
+  margin-top: v.$spacing-6;
+  font-size: v.$text-sm;
+  color: var(--text-muted);
+
+  a {
+    color: var(--primary);
+    font-weight: v.$font-weight-semibold;
+    transition: color v.$transition-fast;
+    &:hover { color: var(--primary-hover); }
+    @include m.focus-ring;
+  }
+}
+
+// ── Divider ───────────────────────────────────────────────────────────────────
+.divider {
+  display: flex;
+  align-items: center;
+  gap: v.$spacing-3;
+  margin: v.$spacing-2 0;
+  color: var(--text-muted);
+  font-size: v.$text-xs;
+
+  &::before,
+  &::after {
+    content: '';
+    flex: 1;
+    border-top: 1px solid var(--border);
+  }
+}
+
+// ── Steps (onboarding) ────────────────────────────────────────────────────────
+.steps {
+  display: flex;
+  align-items: center;
+  gap: v.$spacing-2;
+  margin-bottom: v.$spacing-8;
+  justify-content: center;
+}
+
+.step {
+  width: 2rem;
+  height: 2rem;
+  border-radius: v.$radius-full;
+  @include m.flex-center;
+  font-size: v.$text-xs;
+  font-weight: v.$font-weight-bold;
+  border: 2px solid var(--border);
+  color: var(--text-muted);
+  transition: all v.$transition-fast;
+
+  &--active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+  }
+
+  &--done {
+    background: var(--success);
+    border-color: var(--success);
+    color: #fff;
+  }
+}
+
+.step-line {
+  flex: 1;
+  height: 2px;
+  background: var(--border);
+  max-width: 48px;
+
+  &--done { background: var(--success); }
+}
+
+// ── Tag input (target companies) ──────────────────────────────────────────────
+.tag-input {
+  @include m.flex-col;
+  gap: v.$spacing-2;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: v.$spacing-2;
+  padding: v.$spacing-2 v.$spacing-3;
+  background: var(--input-bg);
+  border: 1.5px solid var(--input-border);
+  border-radius: v.$radius-lg;
+  min-height: 2.75rem;
+  cursor: text;
+
+  &:focus-within { border-color: var(--input-border-focus); }
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: v.$spacing-1;
+  background: var(--primary-subtle);
+  color: var(--primary);
+  padding: 2px v.$spacing-3;
+  border-radius: v.$radius-full;
+  font-size: v.$text-xs;
+  font-weight: v.$font-weight-semibold;
+
+  button {
+    font-size: v.$text-sm;
+    color: currentColor;
+    opacity: 0.7;
+    line-height: 1;
+    &:hover { opacity: 1; }
+  }
+}
+
+.tag-input-field {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: v.$text-sm;
+  color: var(--text);
+  min-width: 120px;
+  flex: 1;
+  &::placeholder { color: var(--input-placeholder); }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0);    }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}

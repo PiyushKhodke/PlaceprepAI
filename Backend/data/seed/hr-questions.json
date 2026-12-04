@@ -1,0 +1,115 @@
+{
+  "title": "HR Interview Questions — Complete Guide for Campus Placements",
+  "company": "",
+  "role": "",
+  "topic": "hr_interview",
+  "year": 2024,
+  "sourceType": "hr_questions",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Tell me about yourself.",
+      "category": "Introduction",
+      "tips": "Use the Present-Past-Future formula: current academics/skills → relevant past experience/projects → future goals that align with the company.",
+      "sample_answer": "I'm a final-year CSE student at XYZ college with a strong foundation in Java and web development. Over the past 2 years, I've built several projects including a task management app and an e-commerce website. I've also completed internships where I worked on REST APIs and database optimization. I'm excited to bring my skills to a company like yours and grow as a software engineer."
+    },
+    {
+      "id": 2,
+      "question": "What are your strengths?",
+      "category": "Self-Assessment",
+      "tips": "List 2-3 relevant technical or soft skills. Back each with a specific example. Avoid generic answers like 'I'm a hard worker'.",
+      "sample_answer": "My key strength is problem-solving. When our team's project pipeline broke a week before submission, I debugged the issue overnight and fixed a critical API integration error. I'm also a quick learner — I picked up React in two weeks to complete a project requirement."
+    },
+    {
+      "id": 3,
+      "question": "What are your weaknesses?",
+      "category": "Self-Assessment",
+      "tips": "Choose a genuine weakness that is NOT critical for the job. Always follow up with what you're doing to improve it. Never say 'I work too hard' — it's cliché.",
+      "sample_answer": "I used to struggle with public speaking and presentations. I recognized this gap during college seminars and proactively joined a debate club and started doing mock presentations. I've improved significantly and I'm continuing to work on this."
+    },
+    {
+      "id": 4,
+      "question": "Why do you want to work for this company?",
+      "category": "Company Research",
+      "tips": "Research the company thoroughly. Mention specific products, culture, growth opportunities, or values. Generic answers are a red flag.",
+      "sample_answer": "TCS is a global leader with presence in 50+ countries and a strong culture of continuous learning through platforms like TCS iON. I'm particularly impressed by TCS's investment in emerging technologies like AI and cloud. The scale of projects here, combined with the structured training for freshers, aligns perfectly with my goal to grow as an engineer."
+    },
+    {
+      "id": 5,
+      "question": "Where do you see yourself in 5 years?",
+      "category": "Career Goals",
+      "tips": "Show ambition but align it with the company's growth path. Mention acquiring expertise, possibly moving into tech lead or specialist roles.",
+      "sample_answer": "In 5 years, I see myself as a senior developer or tech lead, having deep expertise in backend development and cloud architecture. I'd like to lead a small team on impactful projects and contribute to mentoring junior engineers. I believe this company's growth trajectory offers the ideal environment for this journey."
+    },
+    {
+      "id": 6,
+      "question": "Describe a situation where you worked in a team and there was a conflict. How did you resolve it?",
+      "category": "Behavioral (STAR)",
+      "tips": "Use STAR method: Situation, Task, Action, Result. Focus on your role in resolution. Show empathy and communication skills.",
+      "sample_answer": "During our 6th-semester project, two team members disagreed on the tech stack — one wanted Angular, the other React. I organized a structured comparison session where each presented pros and cons with benchmarks. We collectively chose React based on learning curve and community support. The project was delivered on time with 90% test coverage."
+    },
+    {
+      "id": 7,
+      "question": "How do you handle pressure and tight deadlines?",
+      "category": "Behavioral",
+      "tips": "Give a concrete example. Mention planning, prioritization, and communication. Avoid saying you 'love pressure' without backing it up.",
+      "sample_answer": "During my internship, I had a 48-hour deadline to fix a production bug affecting 2000 users. I broke the problem into steps, communicated progress to my manager every 4 hours, focused on isolating the root cause first, and delivered a fix in 36 hours. I've learned to stay calm, prioritize ruthlessly, and ask for help when needed."
+    },
+    {
+      "id": 8,
+      "question": "Are you a leader or a follower?",
+      "category": "Leadership",
+      "tips": "Answer: both, depending on context. Show self-awareness. Give an example of each.",
+      "sample_answer": "I'm comfortable in both roles. As tech lead for my college project, I delegated tasks, set deadlines, and resolved blockers. But during my internship, I was the newest member and gladly followed my senior's guidance while contributing actively. I believe the best team members can switch between roles based on what the situation demands."
+    },
+    {
+      "id": 9,
+      "question": "What do you know about our company?",
+      "category": "Company Research",
+      "tips": "Always research before the interview. Know: founding year, HQ, core business, recent news, revenue, employee count, notable clients.",
+      "sample_answer": "[Customise for each company]. Example for Infosys: Infosys was founded in 1981 by N.R. Narayana Murthy and 6 co-founders with $250 capital. It's now a $18B+ revenue company with 300k+ employees globally. Known for its training center in Mysore — one of the world's largest. Recent focus areas include AI-first delivery and cloud consulting."
+    },
+    {
+      "id": 10,
+      "question": "Why should we hire you?",
+      "category": "Pitch",
+      "tips": "Connect your unique skills and background to the specific role. Be confident, not arrogant.",
+      "sample_answer": "I have a strong grasp of the fundamentals — data structures, OOP, DBMS — and I've validated them through real projects. Unlike many freshers, I have 3 months of internship experience where I worked on production code. I'm also a quick learner and I'm highly motivated to grow here. I believe I'll contribute meaningfully from day one."
+    },
+    {
+      "id": 11,
+      "question": "What is your greatest achievement?",
+      "category": "Achievement",
+      "tips": "Pick a specific, quantifiable achievement. Academic, project, extracurricular, or work-related are all valid.",
+      "sample_answer": "My greatest achievement was winning the Smart India Hackathon (SIH) 2023. Our team of 6 built a real-time traffic congestion prediction system using IoT sensor data and ML. We beat 400+ teams nationwide. Beyond the win, I learned to work under extreme pressure, and it showed me what a motivated team can achieve in 36 hours."
+    },
+    {
+      "id": 12,
+      "question": "Are you comfortable with relocation?",
+      "category": "Practicalities",
+      "tips": "Be honest. If yes, say so clearly. If there are constraints, briefly mention them without over-explaining.",
+      "sample_answer": "Yes, I'm absolutely comfortable with relocation. I'm open to any city. In fact, I see relocation as an opportunity to experience new environments and meet diverse colleagues."
+    },
+    {
+      "id": 13,
+      "question": "What are your hobbies and interests?",
+      "category": "Personality",
+      "tips": "Be genuine. Relate hobbies to transferable skills where possible. Avoid generic answers like 'reading' unless you can discuss specific books.",
+      "sample_answer": "I enjoy competitive programming — I've solved 300+ problems on LeetCode. This has sharpened my logical thinking. I also blog about tech topics, which helps me articulate complex concepts clearly. Outside tech, I'm passionate about badminton, which has taught me discipline and handling wins and losses gracefully."
+    },
+    {
+      "id": 14,
+      "question": "Do you have any questions for us?",
+      "category": "Questions for Interviewer",
+      "tips": "Always ask 1-2 thoughtful questions. Never ask about salary in the first round unless the interviewer brings it up. Ask about growth, team culture, or training.",
+      "sample_answer": "Yes, I have two questions. First, what does the onboarding and training process look like for freshers joining this team? Second, what would success look like for someone in this role after 6 months?"
+    },
+    {
+      "id": 15,
+      "question": "Tell me about a time you failed.",
+      "category": "Resilience",
+      "tips": "Choose a real failure (not trivial). Show ownership, learning, and how you applied that learning. Avoid blaming others.",
+      "sample_answer": "In my 4th semester, I led a team project and misjudged the scope. We underestimated how long the database integration would take and submitted an incomplete project. I learned to always break tasks into time-boxed milestones and create buffer time. Since then, every project I've led has been delivered on or before the deadline."
+    }
+  ]
+}

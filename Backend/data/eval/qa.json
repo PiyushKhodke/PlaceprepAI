@@ -1,0 +1,317 @@
+[
+  {
+    "id": "qa_01",
+    "question": "What are the stages of the TCS NQT selection process?",
+    "expectedSourceTitles": ["TCS NQT Interview Experience — CSE 2024"],
+    "referenceAnswer": "TCS NQT consists of an online assessment covering cognitive and technical skills, followed by Technical, Managerial, and HR interview rounds.",
+    "category": "interview_experience"
+  },
+  {
+    "id": "qa_02",
+    "question": "What coding questions were asked in the TCS digital interview round?",
+    "expectedSourceTitles": ["TCS NQT Interview Experience — CSE 2024"],
+    "referenceAnswer": "Questions included array manipulation, string frequency counts, and dynamic programming on subsets.",
+    "category": "interview_experience"
+  },
+  {
+    "id": "qa_03",
+    "question": "What is the structure of the Infosys InfyTQ examination?",
+    "expectedSourceTitles": ["Infosys InfyTQ Interview Experience — ECE 2024"],
+    "referenceAnswer": "InfyTQ includes a qualifying round focusing on programming and DBMS, followed by final certification and technical interview rounds.",
+    "category": "interview_experience"
+  },
+  {
+    "id": "qa_04",
+    "question": "How should an ECE student prepare for software interviews at Infosys?",
+    "expectedSourceTitles": ["Infosys InfyTQ Interview Experience — ECE 2024"],
+    "referenceAnswer": "Master core OOP concepts, basic SQL queries, and be able to explain how electronics projects utilize software and logic.",
+    "category": "interview_experience"
+  },
+  {
+    "id": "qa_05",
+    "question": "What is Wipro's Elite NLTH pattern?",
+    "expectedSourceTitles": ["Wipro NLTH Interview Experience — IT 2024"],
+    "referenceAnswer": "NLTH comprises aptitude, written communication essay writing, and online coding rounds followed by technical and HR interviews.",
+    "category": "interview_experience"
+  },
+  {
+    "id": "qa_06",
+    "question": "What coding languages are allowed in Wipro NLTH assessment?",
+    "expectedSourceTitles": ["Wipro NLTH Interview Experience — IT 2024"],
+    "referenceAnswer": "Wipro allows C, C++, Java, and Python for the coding assessment.",
+    "category": "interview_experience"
+  },
+  {
+    "id": "qa_07",
+    "question": "What are the Amazon Leadership Principles tested in SDE interviews?",
+    "expectedSourceTitles": ["Amazon SDE Intern Interview Experience — CSE 2024"],
+    "referenceAnswer": "Customer Obsession, Ownership, Bias for Action, Dive Deep, and Earn Trust are heavily evaluated using the STAR behavioral format.",
+    "category": "interview_experience"
+  },
+  {
+    "id": "qa_08",
+    "question": "What DSA topics are most critical for Amazon SDE-1?",
+    "expectedSourceTitles": ["Amazon SDE Intern Interview Experience — CSE 2024"],
+    "referenceAnswer": "Binary Trees, Dynamic Programming, Graphs (BFS/DFS), Heaps, and Hash Maps.",
+    "category": "interview_experience"
+  },
+  {
+    "id": "qa_09",
+    "question": "What is the bar raiser round at Amazon?",
+    "expectedSourceTitles": ["Amazon SDE Intern Interview Experience — CSE 2024"],
+    "referenceAnswer": "An interview conducted by an independent interviewer from another team who ensures the candidate raises the hiring bar on both leadership principles and technical competence.",
+    "category": "interview_experience"
+  },
+  {
+    "id": "qa_10",
+    "question": "How does Accenture conduct the cognitive and technical assessment for ASE?",
+    "expectedSourceTitles": ["Accenture ASE Interview Experience — Mechanical 2024"],
+    "referenceAnswer": "Cognitive assessment tests numerical, verbal, and analytical reasoning; technical tests pseudo-code, networking, and cloud basics.",
+    "category": "interview_experience"
+  },
+  {
+    "id": "qa_11",
+    "question": "Can non-CS students clear Accenture software engineering roles?",
+    "expectedSourceTitles": ["Accenture ASE Interview Experience — Mechanical 2024"],
+    "referenceAnswer": "Yes, non-CS students regularly clear Accenture ASE by demonstrating solid fundamentals in programming, problem solving, and aptitude.",
+    "category": "interview_experience"
+  },
+  {
+    "id": "qa_12",
+    "question": "What are the hiring stages for Cognizant GenC and GenC Next?",
+    "expectedSourceTitles": ["Cognizant GenC Interview Experience — CSE 2024"],
+    "referenceAnswer": "Communication assessment, aptitude and coding round, followed by technical discussion and HR verification.",
+    "category": "interview_experience"
+  },
+  {
+    "id": "qa_13",
+    "question": "What is the difference between a process and a thread?",
+    "expectedSourceTitles": ["CS Fundamentals — OS, DBMS, Computer Networks, OOP Q&A"],
+    "referenceAnswer": "A process is an executing program with its own address space, while a thread is a lightweight unit of execution sharing the process memory and resources.",
+    "category": "cs_fundamentals"
+  },
+  {
+    "id": "qa_14",
+    "question": "What are the four necessary conditions for a deadlock to occur?",
+    "expectedSourceTitles": ["CS Fundamentals — OS, DBMS, Computer Networks, OOP Q&A"],
+    "referenceAnswer": "Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait (Coffman conditions).",
+    "category": "cs_fundamentals"
+  },
+  {
+    "id": "qa_15",
+    "question": "Explain virtual memory and how demand paging operates.",
+    "expectedSourceTitles": ["CS Fundamentals — OS, DBMS, Computer Networks, OOP Q&A"],
+    "referenceAnswer": "Virtual memory maps virtual addresses to physical RAM, loading pages on demand into frames and swapping out inactive pages when memory fills.",
+    "category": "cs_fundamentals"
+  },
+  {
+    "id": "qa_16",
+    "question": "What is thrashing in operating systems?",
+    "expectedSourceTitles": ["CS Fundamentals — OS, DBMS, Computer Networks, OOP Q&A"],
+    "referenceAnswer": "A state where the operating system spends more time swapping pages in and out than executing application instructions.",
+    "category": "cs_fundamentals"
+  },
+  {
+    "id": "qa_17",
+    "question": "What are ACID properties in database management systems?",
+    "expectedSourceTitles": ["CS Fundamentals — OS, DBMS, Computer Networks, OOP Q&A"],
+    "referenceAnswer": "Atomicity (all or nothing), Consistency (preserves validity), Isolation (concurrent execution), and Durability (committed data survives crashes).",
+    "category": "cs_fundamentals"
+  },
+  {
+    "id": "qa_18",
+    "question": "Explain 1NF, 2NF, and 3NF database normalization.",
+    "expectedSourceTitles": ["CS Fundamentals — OS, DBMS, Computer Networks, OOP Q&A"],
+    "referenceAnswer": "1NF requires atomic values; 2NF removes partial dependencies on composite keys; 3NF removes transitive functional dependencies.",
+    "category": "cs_fundamentals"
+  },
+  {
+    "id": "qa_19",
+    "question": "What is the difference between clustered and non-clustered indexing in SQL?",
+    "expectedSourceTitles": ["CS Fundamentals — OS, DBMS, Computer Networks, OOP Q&A"],
+    "referenceAnswer": "A clustered index alters the physical storage order of table data (only one per table), whereas a non-clustered index stores pointers to rows.",
+    "category": "cs_fundamentals"
+  },
+  {
+    "id": "qa_20",
+    "question": "How does the TCP three-way handshake establish a connection?",
+    "expectedSourceTitles": ["CS Fundamentals — OS, DBMS, Computer Networks, OOP Q&A"],
+    "referenceAnswer": "Client sends SYN; server responds with SYN-ACK; client acknowledges with ACK to establish full duplex communication.",
+    "category": "cs_fundamentals"
+  },
+  {
+    "id": "qa_21",
+    "question": "What is the difference between TCP and UDP?",
+    "expectedSourceTitles": ["CS Fundamentals — OS, DBMS, Computer Networks, OOP Q&A"],
+    "referenceAnswer": "TCP is connection-oriented, reliable, and ordered with flow/congestion control, whereas UDP is connectionless, fast, and unreliable.",
+    "category": "cs_fundamentals"
+  },
+  {
+    "id": "qa_22",
+    "question": "What is the four pillars of Object-Oriented Programming?",
+    "expectedSourceTitles": ["CS Fundamentals — OS, DBMS, Computer Networks, OOP Q&A"],
+    "referenceAnswer": "Encapsulation, Abstraction, Inheritance, and Polymorphism.",
+    "category": "cs_fundamentals"
+  },
+  {
+    "id": "qa_23",
+    "question": "How do you calculate speed, distance, and time for train crossing problems?",
+    "expectedSourceTitles": ["Aptitude Question Bank — Quantitative Reasoning"],
+    "referenceAnswer": "Speed = Distance / Time. When crossing a stationary pole, distance is train length; when crossing a platform, distance is train length plus platform length.",
+    "category": "aptitude"
+  },
+  {
+    "id": "qa_24",
+    "question": "A train 150m long travels at 54 km/h. How long does it take to pass an electric pole?",
+    "expectedSourceTitles": ["Aptitude Question Bank — Quantitative Reasoning"],
+    "referenceAnswer": "Speed in m/s = 54 * 5/18 = 15 m/s. Time = 150 / 15 = 10 seconds.",
+    "category": "aptitude"
+  },
+  {
+    "id": "qa_25",
+    "question": "How do you solve time and work problems using the unitary method?",
+    "expectedSourceTitles": ["Aptitude Question Bank — Quantitative Reasoning"],
+    "referenceAnswer": "If a person completes work in N days, 1 day's work is 1/N. Sum daily rates of workers to find combined completion time.",
+    "category": "aptitude"
+  },
+  {
+    "id": "qa_26",
+    "question": "If A can do a job in 10 days and B in 15 days, in how many days can they finish together?",
+    "expectedSourceTitles": ["Aptitude Question Bank — Quantitative Reasoning"],
+    "referenceAnswer": "Combined rate = 1/10 + 1/15 = 5/30 = 1/6. They finish in 6 days together.",
+    "category": "aptitude"
+  },
+  {
+    "id": "qa_27",
+    "question": "How do you compute profit and loss percentage based on cost price and selling price?",
+    "expectedSourceTitles": ["Aptitude Question Bank — Quantitative Reasoning"],
+    "referenceAnswer": "Profit % = (Profit / Cost Price) * 100. Loss % = (Loss / Cost Price) * 100.",
+    "category": "aptitude"
+  },
+  {
+    "id": "qa_28",
+    "question": "What is the formula for compound interest compounded annually?",
+    "expectedSourceTitles": ["Aptitude Question Bank — Quantitative Reasoning"],
+    "referenceAnswer": "A = P * (1 + R/100)^N, where A is amount, P is principal, R is rate, and N is time period.",
+    "category": "aptitude"
+  },
+  {
+    "id": "qa_29",
+    "question": "How should a candidate answer 'Tell me about yourself' in an HR round?",
+    "expectedSourceTitles": ["HR Interview Questions — Complete Guide for Campus Placements"],
+    "referenceAnswer": "Use the Present-Past-Future framework: current degree and skills, key projects and past accomplishments, and why you are excited for this specific company role.",
+    "category": "hr_questions"
+  },
+  {
+    "id": "qa_30",
+    "question": "How do you answer 'What is your greatest weakness' without sounding unhirable?",
+    "expectedSourceTitles": ["HR Interview Questions — Complete Guide for Campus Placements"],
+    "referenceAnswer": "State a genuine non-fatal skill gap, demonstrate self-awareness, and explain the concrete active steps you are taking to overcome it.",
+    "category": "hr_questions"
+  },
+  {
+    "id": "qa_31",
+    "question": "Explain the STAR method for behavioral placement interview questions.",
+    "expectedSourceTitles": ["HR Interview Questions — Complete Guide for Campus Placements"],
+    "referenceAnswer": "Situation (context), Task (your goal), Action (specific steps you took), and Result (quantified outcome and learnings).",
+    "category": "hr_questions"
+  },
+  {
+    "id": "qa_32",
+    "question": "Why do interviewers ask 'Where do you see yourself in 5 years'?",
+    "expectedSourceTitles": ["HR Interview Questions — Complete Guide for Campus Placements"],
+    "referenceAnswer": "To assess long-term ambition, career alignment, stability, and whether your growth trajectory matches the company's organizational path.",
+    "category": "hr_questions"
+  },
+  {
+    "id": "qa_33",
+    "question": "How should a fresher answer questions about salary expectations?",
+    "expectedSourceTitles": ["HR Interview Questions — Complete Guide for Campus Placements"],
+    "referenceAnswer": "State that as a fresher you are focused on learning, mentorship, and building a foundation, and you are comfortable with standard campus industry norms.",
+    "category": "hr_questions"
+  },
+  {
+    "id": "qa_34",
+    "question": "What questions should you ask the interviewer at the end of an HR round?",
+    "expectedSourceTitles": ["HR Interview Questions — Complete Guide for Campus Placements"],
+    "referenceAnswer": "Ask about team engineering culture, mentorship opportunities for campus hires, and typical project lifecycles.",
+    "category": "hr_questions"
+  },
+  {
+    "id": "qa_35",
+    "question": "What is the recommended resume length for engineering campus placements in India?",
+    "expectedSourceTitles": ["Resume Preparation & ATS Optimization Guide 2024"],
+    "referenceAnswer": "Strictly 1 single page for undergraduate freshers.",
+    "category": "resume_guide"
+  },
+  {
+    "id": "qa_36",
+    "question": "What formatting choices cause ATS parsers to fail?",
+    "expectedSourceTitles": ["Resume Preparation & ATS Optimization Guide 2024"],
+    "referenceAnswer": "Multi-column tables, text boxes, images, icons in place of text, and fancy header/footer placements.",
+    "category": "resume_guide"
+  },
+  {
+    "id": "qa_37",
+    "question": "How should bullet points in the project section be written according to the Google X-Y-Z formula?",
+    "expectedSourceTitles": ["Resume Preparation & ATS Optimization Guide 2024"],
+    "referenceAnswer": "Accomplished [X] as measured by [Y] by doing [Z]. Always begin with an action verb and include quantifiable metrics.",
+    "category": "resume_guide"
+  },
+  {
+    "id": "qa_38",
+    "question": "What sections must every engineering fresher resume include?",
+    "expectedSourceTitles": ["Resume Preparation & ATS Optimization Guide 2024"],
+    "referenceAnswer": "Header/Contact Info, Education, Technical Skills, Projects, and Experience / Achievements.",
+    "category": "resume_guide"
+  },
+  {
+    "id": "qa_39",
+    "question": "How does keyword matching work in ATS scoring systems?",
+    "expectedSourceTitles": ["Resume Preparation & ATS Optimization Guide 2024"],
+    "referenceAnswer": "ATS algorithms match hard technical skills, tools, and frameworks from job descriptions with exact terms appearing in the resume text.",
+    "category": "resume_guide"
+  },
+  {
+    "id": "qa_40",
+    "question": "Why should high school grades and hobbies be kept minimal on a tech resume?",
+    "expectedSourceTitles": ["Resume Preparation & ATS Optimization Guide 2024"],
+    "referenceAnswer": "To save premium single-page real estate for relevant technical projects, frameworks, and engineering coursework.",
+    "category": "resume_guide"
+  },
+  {
+    "id": "refusal_01",
+    "question": "What is the recipe for preparing authentic French Beef Bourguignon?",
+    "expectedSourceTitles": [],
+    "referenceAnswer": "I don't have enough information in the knowledge base.",
+    "category": "out_of_kb"
+  },
+  {
+    "id": "refusal_02",
+    "question": "Explain how ancient Roman pottery kiln thermal dynamics operated in 50 BCE.",
+    "expectedSourceTitles": [],
+    "referenceAnswer": "I don't have enough information in the knowledge base.",
+    "category": "out_of_kb"
+  },
+  {
+    "id": "refusal_03",
+    "question": "Who won the Best Pop Solo Performance Grammy in 2023?",
+    "expectedSourceTitles": [],
+    "referenceAnswer": "I don't have enough information in the knowledge base.",
+    "category": "out_of_kb"
+  },
+  {
+    "id": "refusal_04",
+    "question": "What are the rules of underwater hockey in the Pan American championships?",
+    "expectedSourceTitles": [],
+    "referenceAnswer": "I don't have enough information in the knowledge base.",
+    "category": "out_of_kb"
+  },
+  {
+    "id": "refusal_05",
+    "question": "How do you calculate quantum loop gravity holonomy corrections on black hole horizons?",
+    "expectedSourceTitles": [],
+    "referenceAnswer": "I don't have enough information in the knowledge base.",
+    "category": "out_of_kb"
+  }
+]

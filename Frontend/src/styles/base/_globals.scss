@@ -1,0 +1,167 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// _globals.scss — Global utility classes and base styles
+// ─────────────────────────────────────────────────────────────────────────────
+@use '../abstracts/variables' as v;
+@use '../abstracts/mixins' as m;
+
+// ── Scrollbar ─────────────────────────────────────────────────────────────────
+html {
+  @include m.custom-scrollbar(8px);
+}
+
+// ── Focus visible only ─────────────────────────────────────────────────────────
+:focus {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: v.$radius-sm;
+}
+
+// ── Transitions off for prefers-reduced-motion ─────────────────────────────────
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+// ── Utility classes ───────────────────────────────────────────────────────────
+.sr-only {
+  @include m.sr-only;
+}
+
+.truncate {
+  @include m.truncate;
+}
+
+.gradient-text {
+  @include m.gradient-text;
+}
+
+// ── Container ─────────────────────────────────────────────────────────────────
+.container {
+  width: 100%;
+  max-width: #{v.$bp-xl};
+  margin-inline: auto;
+  padding-inline: v.$spacing-6;
+
+  @include m.respond-to(lg) {
+    padding-inline: v.$spacing-8;
+  }
+}
+
+// ── Status badges ─────────────────────────────────────────────────────────────
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: v.$spacing-1;
+  padding: v.$spacing-1 v.$spacing-3;
+  border-radius: v.$radius-full;
+  font-size: v.$text-xs;
+  font-weight: v.$font-weight-semibold;
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+
+  &--success {
+    background: var(--success-bg);
+    color: var(--success);
+  }
+
+  &--warning {
+    background: var(--warning-bg);
+    color: var(--warning);
+  }
+
+  &--error {
+    background: var(--error-bg);
+    color: var(--error);
+  }
+
+  &--info {
+    background: var(--info-bg);
+    color: var(--info);
+  }
+
+  &--primary {
+    background: var(--primary-subtle);
+    color: var(--primary);
+  }
+}
+
+// ── Divider ───────────────────────────────────────────────────────────────────
+.divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: v.$spacing-4 0;
+}
+
+// ── Overlay backdrop ──────────────────────────────────────────────────────────
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  z-index: v.$z-overlay;
+}
+
+// ── Animated entrance ────────────────────────────────────────────────────────
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.5; }
+}
+
+.animate-fade-up   { animation: fade-up 0.35s ease both; }
+.animate-fade-in   { animation: fade-in 0.25s ease both; }
+.animate-scale-in  { animation: scale-in 0.2s ease both; }
+
+// ── Responsive display utilities ──────────────────────────────────────────────
+.hidden-mobile {
+  @media (max-width: #{v.$bp-lg - 1}) {
+    display: none !important;
+  }
+}
+
+.show-mobile {
+  display: none !important;
+  @media (max-width: #{v.$bp-lg - 1}) {
+    display: flex !important;
+  }
+}

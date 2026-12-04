@@ -1,0 +1,125 @@
+@use '../../../styles/abstracts/variables' as v;
+@use '../../../styles/abstracts/mixins' as m;
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-4;
+  width: 100%;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: v.$radius-xl;
+  padding: v.$spacing-5;
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-3;
+  transition: all v.$transition-fast;
+
+  &:hover {
+    border-color: var(--primary);
+    box-shadow: v.$shadow-sm;
+  }
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: v.$spacing-3;
+}
+
+.sectionBadge {
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--primary);
+  background: var(--primary-subtle);
+  padding: 0.22rem 0.65rem;
+  border-radius: v.$radius-full;
+  letter-spacing: 0.04em;
+}
+
+.issueText {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.45;
+}
+
+.rewriteBox {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: v.$spacing-4;
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-2;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  position: relative;
+}
+
+.beforeLine {
+  color: var(--text-muted);
+  font-family: v.$font-mono;
+  font-size: 0.84rem;
+  padding-left: 0.5rem;
+  border-left: 2px solid var(--error);
+}
+
+.afterLine {
+  color: var(--text);
+  font-family: v.$font-mono;
+  font-size: 0.86rem;
+  font-weight: 500;
+  padding-left: 0.5rem;
+  border-left: 2px solid var(--success);
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: v.$spacing-3;
+  margin-top: 0.2rem;
+}
+
+.copyBtn {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 0.35rem 0.8rem;
+  border-radius: v.$radius-md;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  transition: all v.$transition-fast;
+
+  &:hover {
+    background: var(--surface-2);
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+}
+
+.citationLink {
+  font-size: 0.8rem;
+  color: var(--primary);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}

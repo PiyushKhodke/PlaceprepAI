@@ -1,0 +1,612 @@
+@use '../../styles/abstracts/variables' as v;
+@use '../../styles/abstracts/mixins' as m;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-6;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: v.$spacing-6 v.$spacing-4;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: v.$spacing-4;
+  flex-wrap: wrap;
+
+  h1 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--text);
+    margin: 0;
+  }
+
+  p {
+    margin: 0.25rem 0 0;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+  }
+}
+
+.historyToggleBtn {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 0.5rem 1rem;
+  border-radius: v.$radius-lg;
+  font-weight: 600;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: all v.$transition-fast;
+
+  &:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+}
+
+/* ── 1. SETUP WIZARD ─────────────────────────────────────────────────────── */
+.wizardCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: v.$radius-2xl;
+  padding: v.$spacing-8;
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-6;
+  box-shadow: v.$shadow-sm;
+}
+
+.wizardGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: v.$spacing-5;
+
+  @media (max-width: 640px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+
+  label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    letter-spacing: 0.04em;
+  }
+
+  input, select {
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    border-radius: v.$radius-lg;
+    padding: 0.65rem 0.9rem;
+    color: var(--text);
+    font-size: 0.92rem;
+    outline: none;
+    transition: all v.$transition-fast;
+
+    &:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px hsl(231, 77%, 55%, 0.15);
+    }
+  }
+}
+
+.focusGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+
+  @media (max-width: 640px) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.focusCheckbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  padding: 0.5rem 0.75rem;
+  border-radius: v.$radius-lg;
+  font-size: 0.82rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all v.$transition-fast;
+
+  input {
+    accent-color: var(--primary);
+    cursor: pointer;
+  }
+
+  &.checked {
+    border-color: var(--primary);
+    background: hsl(231, 77%, 55%, 0.08);
+    color: var(--primary);
+    font-weight: 600;
+  }
+}
+
+.startBtn {
+  background: var(--gradient-primary);
+  color: #fff;
+  border: none;
+  padding: 0.85rem 2rem;
+  border-radius: v.$radius-xl;
+  font-size: 1.05rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: all v.$transition-fast;
+  align-self: center;
+  box-shadow: v.$shadow-md;
+
+  &:hover:not(:disabled) {
+    filter: brightness(1.12);
+    transform: translateY(-2px);
+    box-shadow: v.$shadow-lg;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+/* ── 2. ACTIVE SIMULATOR ─────────────────────────────────────────────────── */
+.simulatorCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: v.$radius-2xl;
+  padding: v.$spacing-6;
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-5;
+  box-shadow: v.$shadow-sm;
+}
+
+.simHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: v.$spacing-4;
+  padding-bottom: v.$spacing-4;
+  border-bottom: 1px solid var(--border);
+
+  @media (max-width: 600px) {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+
+    .timer {
+      align-self: flex-start;
+    }
+  }
+}
+
+.progression {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  .qBadge {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--text);
+  }
+
+  .metaPill {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--primary);
+    background: hsl(231, 77%, 55%, 0.1);
+    padding: 0.2rem 0.5rem;
+    border-radius: v.$radius-full;
+  }
+}
+
+.timer {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: v.$font-mono;
+  font-weight: 800;
+  font-size: 1.1rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: v.$radius-full;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text);
+
+  &.warning {
+    color: var(--warning);
+    border-color: var(--warning);
+    background: hsl(38, 92%, 55%, 0.1);
+  }
+
+  &.danger {
+    color: var(--error);
+    border-color: var(--error);
+    background: hsl(0, 84%, 60%, 0.12);
+    animation: pulse 1s infinite;
+  }
+}
+
+.questionBubble {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: v.$radius-2xl;
+  padding: v.$spacing-5 v.$spacing-6;
+  display: flex;
+  gap: v.$spacing-4;
+  align-items: flex-start;
+
+  .aiIcon {
+    font-size: 1.8rem;
+  }
+
+  .qBody {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+
+    .topicTag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--primary);
+      letter-spacing: 0.04em;
+    }
+
+    h3 {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--text);
+      line-height: 1.5;
+    }
+  }
+}
+
+.answerArea {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+
+  textarea {
+    width: 100%;
+    min-height: 140px;
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    border-radius: v.$radius-xl;
+    padding: v.$spacing-4;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 0.95rem;
+    line-height: 1.55;
+    resize: vertical;
+    outline: none;
+    transition: all v.$transition-fast;
+
+    &:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px hsl(231, 77%, 55%, 0.15);
+    }
+  }
+}
+
+.answerFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: v.$spacing-4;
+
+  .charCount {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+  }
+
+  .submitAnswerBtn {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    padding: 0.65rem 1.4rem;
+    border-radius: v.$radius-lg;
+    font-weight: 700;
+    font-size: 0.92rem;
+    cursor: pointer;
+    transition: all v.$transition-fast;
+
+    &:hover:not(:disabled) {
+      filter: brightness(1.12);
+      transform: translateY(-1px);
+    }
+
+    &:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+  }
+}
+
+/* ── Inline Feedback Card ────────────────────────────────────────────────── */
+.feedbackCard {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: v.$radius-2xl;
+  padding: v.$spacing-5 v.$spacing-6;
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-4;
+  animation: fadeIn 0.25s ease-out;
+}
+
+.feedbackHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.scoreBadge {
+  font-size: 1.25rem;
+  font-weight: 800;
+  font-family: v.$font-mono;
+  padding: 0.35rem 0.9rem;
+  border-radius: v.$radius-full;
+
+  &.high {
+    background: hsl(142, 71%, 45%, 0.12);
+    color: var(--success);
+    border: 1px solid hsl(142, 71%, 45%, 0.25);
+  }
+
+  &.medium {
+    background: hsl(38, 92%, 55%, 0.12);
+    color: var(--warning);
+    border: 1px solid hsl(38, 92%, 55%, 0.25);
+  }
+
+  &.low {
+    background: hsl(0, 84%, 60%, 0.12);
+    color: var(--error);
+    border: 1px solid hsl(0, 84%, 60%, 0.25);
+  }
+}
+
+.feedbackText {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--text);
+  margin: 0;
+}
+
+.feedbackCols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: v.$spacing-4;
+
+  @media (max-width: 640px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.feedbackBox {
+  background: var(--surface-2);
+  border-radius: v.$radius-lg;
+  padding: v.$spacing-3 v.$spacing-4;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+
+  h4 {
+    margin: 0;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  ul {
+    margin: 0;
+    padding-left: 1.1rem;
+    font-size: 0.88rem;
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+}
+
+.modelAnswerBox {
+  background: hsl(227, 95%, 93%, 0.12);
+  border: 1px solid hsl(227, 83%, 62%, 0.3);
+  padding: v.$spacing-4;
+  border-radius: v.$radius-lg;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+
+  h4 {
+    margin: 0;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--primary);
+    text-transform: uppercase;
+  }
+
+  p {
+    margin: 0;
+    font-size: 0.88rem;
+    line-height: 1.55;
+    color: var(--text);
+    white-space: pre-wrap;
+  }
+}
+
+.nextActionBtn {
+  align-self: flex-end;
+  background: var(--gradient-primary);
+  color: #fff;
+  border: none;
+  padding: 0.65rem 1.6rem;
+  border-radius: v.$radius-xl;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all v.$transition-fast;
+
+  &:hover {
+    filter: brightness(1.12);
+    transform: translateY(-1px);
+  }
+}
+
+/* ── 3. FINAL PERFORMANCE REPORT ─────────────────────────────────────────── */
+.reportCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: v.$radius-2xl;
+  padding: v.$spacing-8;
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-6;
+  box-shadow: v.$shadow-sm;
+}
+
+.reportHero {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: v.$spacing-6;
+  align-items: center;
+
+  @media (max-width: 700px) {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+
+.overallGauge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  border: 8px solid var(--primary);
+  margin: 0 auto;
+
+  .bigScore {
+    font-size: 2.8rem;
+    font-weight: 800;
+    font-family: v.$font-mono;
+    color: var(--text);
+    line-height: 1;
+  }
+
+  .label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    margin-top: 0.2rem;
+  }
+}
+
+.topicBarsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.topicBarItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+
+  .tbHeader {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text);
+  }
+
+  .tbTrack {
+    width: 100%;
+    height: 8px;
+    background: var(--surface-2);
+    border-radius: v.$radius-full;
+    overflow: hidden;
+  }
+
+  .tbFill {
+    height: 100%;
+    border-radius: v.$radius-full;
+    background: var(--primary);
+  }
+}
+
+.weakUpdateBanner {
+  background: hsl(142, 71%, 45%, 0.1);
+  border: 1px solid hsl(142, 71%, 45%, 0.25);
+  color: var(--success);
+  padding: v.$spacing-4;
+  border-radius: v.$radius-xl;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.planCard {
+  background: var(--surface-2);
+  border-radius: v.$radius-xl;
+  padding: v.$spacing-5;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+
+  h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text);
+  }
+
+  ol {
+    margin: 0;
+    padding-left: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+
+    li {
+      font-size: 0.9rem;
+      line-height: 1.5;
+      color: var(--text);
+    }
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}

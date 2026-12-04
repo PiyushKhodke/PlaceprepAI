@@ -1,0 +1,150 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// Button.module.scss
+// ─────────────────────────────────────────────────────────────────────────────
+@use '../../styles/abstracts/variables' as v;
+@use '../../styles/abstracts/mixins' as m;
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: v.$spacing-2;
+  padding: v.$spacing-3 v.$spacing-6;
+  border-radius: v.$radius-lg;
+  font-size: v.$text-sm;
+  font-weight: v.$font-weight-semibold;
+  font-family: v.$font-sans;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  border: 1.5px solid transparent;
+  transition:
+    background v.$transition-fast,
+    color v.$transition-fast,
+    border-color v.$transition-fast,
+    box-shadow v.$transition-fast,
+    transform v.$transition-fast;
+  position: relative;
+  overflow: hidden;
+  text-decoration: none;
+  user-select: none;
+
+  // Ripple layer
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: rgba(255, 255, 255, 0.12);
+    opacity: 0;
+    transition: opacity v.$transition-fast;
+  }
+
+  &:hover::after { opacity: 1; }
+  &:active { transform: scale(0.98); }
+
+  @include m.focus-ring;
+
+  // ── Variants ─────────────────────────────────────────────────────────────
+  &--primary {
+    background: var(--gradient-brand);
+    color: #fff;
+    box-shadow: 0 1px 3px rgb(0 0 0 / 0.2);
+
+    &:hover { box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4); }
+  }
+
+  &--secondary {
+    background: var(--surface-alt);
+    color: var(--text);
+    border-color: var(--border);
+
+    &:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: var(--primary-light);
+    }
+  }
+
+  &--ghost {
+    background: transparent;
+    color: var(--text-secondary);
+
+    &:hover {
+      background: var(--surface-alt);
+      color: var(--text);
+    }
+  }
+
+  &--danger {
+    background: var(--error-bg);
+    color: var(--error);
+    border-color: var(--error);
+
+    &:hover {
+      background: var(--error);
+      color: #fff;
+    }
+  }
+
+  &--outline {
+    background: transparent;
+    border-color: var(--primary);
+    color: var(--primary);
+
+    &:hover {
+      background: var(--primary-light);
+    }
+  }
+
+  // ── Sizes ─────────────────────────────────────────────────────────────────
+  &--sm {
+    padding: v.$spacing-2 v.$spacing-4;
+    font-size: v.$text-xs;
+    border-radius: v.$radius-md;
+  }
+
+  &--lg {
+    padding: v.$spacing-4 v.$spacing-8;
+    font-size: v.$text-base;
+    border-radius: v.$radius-xl;
+  }
+
+  &--icon {
+    width: 2.25rem;
+    height: 2.25rem;
+    padding: 0;
+    border-radius: v.$radius-lg;
+  }
+
+  // ── States ────────────────────────────────────────────────────────────────
+  &--full { width: 100%; }
+
+  &:disabled,
+  &--loading {
+    opacity: 0.55;
+    cursor: not-allowed;
+    pointer-events: none;
+    transform: none;
+  }
+
+  // ── Loading spinner ───────────────────────────────────────────────────────
+  .spinner {
+    width: 1em;
+    height: 1em;
+    border: 2px solid currentColor;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+    flex-shrink: 0;
+  }
+
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+
+  @include m.reduced-motion {
+    .spinner { animation: none; }
+    transition: none;
+  }
+}

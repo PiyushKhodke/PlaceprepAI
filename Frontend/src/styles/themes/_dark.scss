@@ -1,0 +1,72 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// _dark.scss — Dark theme CSS custom properties
+// Applied via [data-theme='dark'] on the <html> element.
+// ─────────────────────────────────────────────────────────────────────────────
+@use '../abstracts/variables' as v;
+
+[data-theme='dark'] {
+  // ── Brand ─────────────────────────────────────────────────────────────────
+  --primary:        #7186B8;
+  --primary-hover:  #A9B8E8;
+  --primary-active: #C8D4F0;
+  --primary-light:  rgba(113, 134, 184, 0.12);
+  --primary-subtle: rgba(113, 134, 184, 0.18);
+
+  --secondary:      #A9B8E8;
+  --accent:         #A9B8E8;
+  --accent-hover:   #C8D4F0;
+
+  // ── Backgrounds ───────────────────────────────────────────────────────────
+  --bg:             #121722;
+  --bg-alt:         #181E2C;
+  --surface:        #1A2130;
+  --surface-card:   #1A2130;
+  --surface-alt:    #222B3E;
+  --surface-raised: #222B3E;
+
+  // ── Sidebar ───────────────────────────────────────────────────────────────
+  --sidebar-bg:     #161C29;
+  --sidebar-text:   #A7B0C0;
+  --sidebar-active: rgba(113, 134, 184, 0.18);
+  --sidebar-hover:  rgba(255, 255, 255, 0.05);
+
+  // ── Text ──────────────────────────────────────────────────────────────────
+  --text:           #F1F4FA;
+  --text-secondary: #A7B0C0;
+  --text-muted:     #7B8494;
+  --text-on-primary: #FFFFFF;
+  --text-on-accent:  #141B26;
+
+  // ── Borders ───────────────────────────────────────────────────────────────
+  --border:         #263044;
+  --border-strong:  #334059;
+  --border-focus:   #A9B8E8;
+
+  // ── Status ────────────────────────────────────────────────────────────────
+  --success:        #4FB286;
+  --warning:        #E0A24B;
+  --error:          #E06C6C;
+  --info:           #6BA2DC;
+
+  --success-bg:     rgba(79, 178, 134, 0.12);
+  --warning-bg:     rgba(224, 162, 75, 0.12);
+  --error-bg:       rgba(224, 108, 108, 0.12);
+  --info-bg:        rgba(107, 162, 220, 0.12);
+
+  // ── Inputs ────────────────────────────────────────────────────────────────
+  --input-bg:       #20293A;
+  --input-border:   #2D384E;
+  --input-border-focus: #A9B8E8;
+  --input-placeholder: #6E7787;
+
+  // ── Shadows ───────────────────────────────────────────────────────────────
+  --shadow-card:    0 1px 3px 0 rgba(0, 0, 0, 0.25);
+  --shadow-elevated: 0 8px 20px -4px rgba(0, 0, 0, 0.35);
+
+  // ── Gradients ─────────────────────────────────────────────────────────────
+  --gradient-brand: linear-gradient(135deg, #334B85, #7186B8);
+  --gradient-hero:  linear-gradient(135deg, #293D6E 0%, #334B85 100%);
+  --gradient-subtle: linear-gradient(180deg, rgba(113, 134, 184, 0.08) 0%, transparent 100%);
+
+  color-scheme: dark;
+}

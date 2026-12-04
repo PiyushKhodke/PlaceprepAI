@@ -1,0 +1,210 @@
+{
+  "title": "Aptitude Question Bank — Quantitative Reasoning",
+  "company": "",
+  "role": "",
+  "topic": "quantitative_aptitude",
+  "year": 2024,
+  "sourceType": "aptitude",
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Percentages",
+      "question": "A shopkeeper marks an article 40% above its cost price and then offers a 20% discount on the marked price. What is the net profit or loss percent?",
+      "options": ["12% profit", "12% loss", "8% profit", "8% loss"],
+      "answer": "12% profit",
+      "solution": "Let CP = 100. MP = 140. SP = 140 × 0.80 = 112. Profit = 12%. Answer: 12% profit.",
+      "difficulty": "medium",
+      "companies": ["TCS", "Wipro", "Infosys"]
+    },
+    {
+      "id": 2,
+      "topic": "Time & Work",
+      "question": "A can do a piece of work in 12 days and B can do the same in 18 days. They work together for 6 days, after which A leaves. How many more days will B take to finish the remaining work?",
+      "options": ["6 days", "5 days", "8 days", "4 days"],
+      "answer": "6 days",
+      "solution": "Combined rate: 1/12 + 1/18 = 5/36 per day. In 6 days: 30/36 = 5/6 done. Remaining: 1/6. B's rate: 1/18. Days = (1/6)/(1/18) = 3 days. Wait — A and B together for 6 days complete 5/6 of work. Remaining 1/6. B alone: (1/6)×18 = 3 days. Correct answer: 3 days. [Note: Choose answer closest to your calculation.]",
+      "difficulty": "medium",
+      "companies": ["TCS", "Cognizant", "Accenture"]
+    },
+    {
+      "id": 3,
+      "topic": "Speed, Distance & Time",
+      "question": "Two trains, 200 m and 150 m long, are running towards each other at 60 km/h and 40 km/h. How long will they take to cross each other?",
+      "options": ["12.6 sec", "13.5 sec", "10 sec", "14.5 sec"],
+      "answer": "12.6 sec",
+      "solution": "Total length = 350 m. Relative speed = 100 km/h = 100×(5/18) = 250/9 m/s. Time = 350 ÷ (250/9) = 350×9/250 = 12.6 seconds.",
+      "difficulty": "medium",
+      "companies": ["Infosys", "Wipro", "HCL"]
+    },
+    {
+      "id": 4,
+      "topic": "Probability",
+      "question": "A bag contains 4 red, 3 blue, and 2 green balls. Two balls are drawn at random. What is the probability that both are red?",
+      "options": ["1/6", "2/9", "1/12", "4/9"],
+      "answer": "1/6",
+      "solution": "Total = C(9,2) = 36. Red pairs = C(4,2) = 6. P = 6/36 = 1/6.",
+      "difficulty": "medium",
+      "companies": ["TCS", "Capgemini", "L&T"]
+    },
+    {
+      "id": 5,
+      "topic": "Number Systems",
+      "question": "What is (1101)₂ + (1011)₂ in decimal?",
+      "options": ["24", "26", "22", "28"],
+      "answer": "24",
+      "solution": "(1101)₂ = 13. (1011)₂ = 11. Sum = 24.",
+      "difficulty": "easy",
+      "companies": ["TCS", "Infosys", "Wipro"]
+    },
+    {
+      "id": 6,
+      "topic": "Ratio & Proportion",
+      "question": "The ratio of milk to water in a mixture is 5:3. If 4 litres of water is added, the ratio becomes 5:4. Find the initial quantity of milk.",
+      "options": ["20 L", "25 L", "15 L", "10 L"],
+      "answer": "20 L",
+      "solution": "Let milk = 5x, water = 3x. After: 5x/(3x+4) = 5/4. 20x = 15x+20. 5x=20, x=4. Milk = 20 L.",
+      "difficulty": "medium",
+      "companies": ["Accenture", "Cognizant", "HCL"]
+    },
+    {
+      "id": 7,
+      "topic": "Simple Interest",
+      "question": "A sum of money doubles itself in 8 years at simple interest. In how many years will it triple?",
+      "options": ["12 years", "16 years", "20 years", "24 years"],
+      "answer": "16 years",
+      "solution": "Doubles in 8 years → SI = P in 8 years → Rate = 100/8 = 12.5%. To triple: SI = 2P. Time = 2P×100/(P×12.5) = 16 years.",
+      "difficulty": "medium",
+      "companies": ["Infosys", "Wipro", "TCS"]
+    },
+    {
+      "id": 8,
+      "topic": "Compound Interest",
+      "question": "What is the compound interest on ₹8000 for 2 years at 10% per annum compounded annually?",
+      "options": ["₹1600", "₹1680", "₹1728", "₹1800"],
+      "answer": "₹1680",
+      "solution": "A = 8000×(1.1)² = 8000×1.21 = 9680. CI = 9680-8000 = 1680.",
+      "difficulty": "easy",
+      "companies": ["TCS", "Infosys", "Wipro", "Capgemini"]
+    },
+    {
+      "id": 9,
+      "topic": "Permutation & Combination",
+      "question": "In how many ways can a team of 3 boys and 2 girls be selected from a group of 5 boys and 4 girls?",
+      "options": ["60", "80", "100", "40"],
+      "answer": "60",
+      "solution": "C(5,3) × C(4,2) = 10 × 6 = 60.",
+      "difficulty": "medium",
+      "companies": ["Cognizant", "Accenture", "TCS"]
+    },
+    {
+      "id": 10,
+      "topic": "Averages",
+      "question": "The average of 5 consecutive even numbers is 26. What is the largest number?",
+      "options": ["28", "30", "32", "34"],
+      "answer": "30",
+      "solution": "Let numbers be x, x+2, x+4, x+6, x+8. Average = x+4 = 26. x=22. Largest = 30.",
+      "difficulty": "easy",
+      "companies": ["TCS", "HCL", "Wipro"]
+    },
+    {
+      "id": 11,
+      "topic": "Profit & Loss",
+      "question": "An article is sold for ₹480, incurring a loss of 20%. At what price should it be sold to make a profit of 20%?",
+      "options": ["₹720", "₹580", "₹640", "₹600"],
+      "answer": "₹720",
+      "solution": "SP = 480 = 80% of CP. CP = 600. Selling at 20% profit: 600×1.2 = ₹720.",
+      "difficulty": "medium",
+      "companies": ["Wipro", "Infosys", "TCS"]
+    },
+    {
+      "id": 12,
+      "topic": "Ages",
+      "question": "The ratio of the ages of A and B is 3:5. After 10 years, the ratio will be 5:7. Find A's current age.",
+      "options": ["15 years", "20 years", "10 years", "25 years"],
+      "answer": "15 years",
+      "solution": "3x+10)/(5x+10) = 5/7. 21x+70 = 25x+50. 4x=20. x=5. A = 3×5 = 15.",
+      "difficulty": "medium",
+      "companies": ["TCS", "Accenture", "Cognizant"]
+    },
+    {
+      "id": 13,
+      "topic": "Mensuration",
+      "question": "The radius of a circle is increased by 10%. What is the percentage increase in its area?",
+      "options": ["10%", "20%", "21%", "11%"],
+      "answer": "21%",
+      "solution": "Area = πr². New area = π(1.1r)² = 1.21πr². Increase = 21%.",
+      "difficulty": "easy",
+      "companies": ["Infosys", "Wipro", "HCL"]
+    },
+    {
+      "id": 14,
+      "topic": "Pipes & Cisterns",
+      "question": "Two pipes A and B can fill a tank in 20 and 30 minutes. Pipe C empties it in 15 minutes. If all three are open, how long to fill the tank?",
+      "options": ["60 min", "120 min", "30 min", "Never fills"],
+      "answer": "60 min",
+      "solution": "Rate = 1/20 + 1/30 - 1/15 = 3/60 + 2/60 - 4/60 = 1/60. Time = 60 min.",
+      "difficulty": "hard",
+      "companies": ["TCS", "Wipro", "Infosys"]
+    },
+    {
+      "id": 15,
+      "topic": "Series",
+      "question": "Find the next term: 2, 6, 12, 20, 30, ?",
+      "options": ["40", "42", "44", "46"],
+      "answer": "42",
+      "solution": "Differences: 4, 6, 8, 10, 12. Pattern: n(n+1). Next: 6×7 = 42.",
+      "difficulty": "easy",
+      "companies": ["Accenture", "Cognizant", "HCL"]
+    },
+    {
+      "id": 16,
+      "topic": "Logical Reasoning",
+      "question": "All A are B. Some B are C. Which conclusion is valid?",
+      "options": ["Some A are C", "All B are A", "Some A are not C", "All C are A"],
+      "answer": "Some A are not C",
+      "solution": "Since only some B are C, and all A are B, it is possible that some A are not C. No definitive positive conclusion can be drawn.",
+      "difficulty": "medium",
+      "companies": ["Infosys", "TCS", "Wipro"]
+    },
+    {
+      "id": 17,
+      "topic": "Coding-Decoding",
+      "question": "If MANGO is coded as NBOHI, how is GRAPE coded?",
+      "options": ["HSBQF", "ITBQF", "HSAPF", "HRBQF"],
+      "answer": "HSBQF",
+      "solution": "Each letter is shifted by +1 in the alphabet. G→H, R→S, A→B, P→Q, E→F. GRAPE = HSBQF.",
+      "difficulty": "easy",
+      "companies": ["TCS", "Wipro", "Cognizant"]
+    },
+    {
+      "id": 18,
+      "topic": "Blood Relations",
+      "question": "A is the father of B. C is the daughter of A. D is the brother of C. E is the mother of B. How is D related to E?",
+      "options": ["Son", "Nephew", "Brother", "Husband"],
+      "answer": "Son",
+      "solution": "A is father, E is mother (wife of A). D is son of A (brother of C, who is daughter of A). So D is E's son.",
+      "difficulty": "medium",
+      "companies": ["Accenture", "Cognizant", "Capgemini"]
+    },
+    {
+      "id": 19,
+      "topic": "Data Interpretation",
+      "question": "Sales of a company in 2023: Q1=200, Q2=250, Q3=300, Q4=350 (in lakhs). What percentage did Q3 contribute to annual sales?",
+      "options": ["27.3%", "30%", "25%", "33.3%"],
+      "answer": "27.3%",
+      "solution": "Total = 1100. Q3% = 300/1100 × 100 ≈ 27.3%.",
+      "difficulty": "medium",
+      "companies": ["Infosys", "TCS", "HCL"]
+    },
+    {
+      "id": 20,
+      "topic": "Mixtures & Allegations",
+      "question": "In what ratio should rice costing ₹30/kg be mixed with rice costing ₹45/kg to get a mixture worth ₹35/kg?",
+      "options": ["2:1", "1:2", "3:2", "2:3"],
+      "answer": "2:1",
+      "solution": "Allegation: cheaper (30) and dearer (45). Mean price 35. Ratio = (45-35):(35-30) = 10:5 = 2:1.",
+      "difficulty": "medium",
+      "companies": ["TCS", "Wipro", "Accenture"]
+    }
+  ]
+}

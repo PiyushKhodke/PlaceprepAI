@@ -1,0 +1,45 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// AppShell.module.scss — Main layout wrapper
+// ─────────────────────────────────────────────────────────────────────────────
+@use '../../styles/abstracts/variables' as v;
+@use '../../styles/abstracts/mixins' as m;
+
+.shell {
+  display: flex;
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.main {
+  flex: 1;
+  margin-left: v.$sidebar-width;
+  padding-top: v.$navbar-height;
+  min-height: 100vh;
+  transition: margin-left v.$transition-normal;
+  @include m.flex-col;
+
+  &--collapsed { margin-left: v.$sidebar-collapsed-width; }
+
+  // On mobile, no sidebar margin
+  @media (max-width: #{v.$bp-lg - 1}) {
+    margin-left: 0;
+  }
+}
+
+.content {
+  flex: 1;
+  padding: v.$spacing-8 v.$spacing-6;
+  @include m.flex-col;
+  gap: v.$spacing-6;
+  max-width: 1400px;
+  width: 100%;
+  margin-inline: auto;
+
+  @include m.respond-to(lg) {
+    padding: v.$spacing-10 v.$spacing-8;
+  }
+
+  @media (max-width: #{v.$bp-sm - 1}) {
+    padding: v.$spacing-6 v.$spacing-4;
+  }
+}

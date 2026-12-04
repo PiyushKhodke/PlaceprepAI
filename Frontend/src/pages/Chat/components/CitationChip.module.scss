@@ -1,0 +1,45 @@
+@use '../../../styles/abstracts/variables' as v;
+@use '../../../styles/abstracts/mixins' as m;
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.15rem 0.55rem;
+  margin: 0 0.2rem;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: v.$radius-full;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--primary);
+  cursor: pointer;
+  vertical-align: middle;
+  transition: all v.$transition-fast;
+  user-select: none;
+
+  &:hover {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+    transform: translateY(-1px);
+    box-shadow: v.$shadow-xs;
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+.num {
+  font-feature-settings: 'tnum';
+  font-family: v.$font-mono;
+}
+
+.company {
+  max-width: 90px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  opacity: 0.85;
+}

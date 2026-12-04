@@ -1,0 +1,164 @@
+[
+  {
+    "summary": {
+      "configName": "Baseline (Hybrid + Reranker)",
+      "totalItems": 5,
+      "inKbItems": 5,
+      "outOfKbItems": 0,
+      "retrieval": {
+        "meanPrecisionAt3": "0.7333",
+        "meanPrecisionAt5": "0.6400",
+        "meanRecallAt3": "1.0000",
+        "meanRecallAt5": "1.0000",
+        "mrr": "0.9000"
+      },
+      "generation": {
+        "meanFaithfulness": "9.00",
+        "meanAnswerRelevance": "8.00",
+        "meanCitationCorrectness": "9.00",
+        "hallucinationRate": "0.0%",
+        "refusalAccuracy": "0.0%"
+      },
+      "latency": {
+        "retrievalP50": 20,
+        "retrievalP95": 217,
+        "generationP50": 20,
+        "generationP95": 20,
+        "totalP50": 96,
+        "totalP95": 419
+      }
+    },
+    "results": [
+      {
+        "id": "qa_01",
+        "question": "What are the stages of the TCS NQT selection process?",
+        "category": "interview_experience",
+        "isOutOfKb": false,
+        "refused": false,
+        "p3": 1,
+        "p5": 0.8,
+        "r3": 1,
+        "r5": 1,
+        "mrr": 1,
+        "judge": {
+          "faithfulnessScore": 9,
+          "answerRelevanceScore": 8,
+          "citationCorrectnessScore": 9,
+          "isHallucinated": false,
+          "rationale": "Fallback heuristic evaluation."
+        },
+        "answer": "According to the knowledge base:\n• ## Selection Process Overview TCS NQT 2024 had 4 rounds: 1. Online Test (NQT) 2. Technical Interview 3. Managerial Round 4. HR Round  ---  ## Round 1: Online Te [1].\n• **Tips**: Cutoffs vary by test centre. Aim to clear all sectional cutoffs. The coding section is separate and has its own cutoff for TCS Digital band.  ---  ## [2].\n• --- title: \"TCS NQT Interview Experience — CSE 2024\" company: \"TCS\" role: \"Software Engineer\" topic: \"interview_experience\" year: 2024 sourceType: \"interview_ex [3].",
+        "citationsCount": 3,
+        "timings": {
+          "retrievalMs": 217,
+          "generationMs": 20,
+          "totalMs": 419
+        }
+      },
+      {
+        "id": "qa_02",
+        "question": "What coding questions were asked in the TCS digital interview round?",
+        "category": "interview_experience",
+        "isOutOfKb": false,
+        "refused": false,
+        "p3": 1,
+        "p5": 0.8,
+        "r3": 1,
+        "r5": 1,
+        "mrr": 1,
+        "judge": {
+          "faithfulnessScore": 9,
+          "answerRelevanceScore": 8,
+          "citationCorrectnessScore": 9,
+          "isHallucinated": false,
+          "rationale": "Fallback heuristic evaluation."
+        },
+        "answer": "According to the knowledge base:\n• **Tips**: Cutoffs vary by test centre. Aim to clear all sectional cutoffs. The coding section is separate and has its own cutoff for TCS Digital band.  ---  ## [1].\n• ---  ## Round 4: HR Round (15 minutes)  Standard HR questions: - Tell me about yourself. - What are your strengths and weaknesses? - Are you okay with a 2-year [2].\n• ---  ## Tips from Experience - Practice aptitude on PrepInsta and IndiaBix. - For TCS Digital, solve at least 50 coding problems on LeetCode (easy-medium). - Be [3].",
+        "citationsCount": 3,
+        "timings": {
+          "retrievalMs": 19,
+          "generationMs": 18,
+          "totalMs": 96
+        }
+      },
+      {
+        "id": "qa_03",
+        "question": "What is the structure of the Infosys InfyTQ examination?",
+        "category": "interview_experience",
+        "isOutOfKb": false,
+        "refused": false,
+        "p3": 0.6666666666666666,
+        "p5": 0.8,
+        "r3": 1,
+        "r5": 1,
+        "mrr": 1,
+        "judge": {
+          "faithfulnessScore": 9,
+          "answerRelevanceScore": 8,
+          "citationCorrectnessScore": 9,
+          "isHallucinated": false,
+          "rationale": "Fallback heuristic evaluation."
+        },
+        "answer": "According to the knowledge base:\n• # Infosys InfyTQ Interview Experience — ECE 2024  ## Candidate Profile - Branch: Electronics & Communication Engineering - CGPA: 7.8 - Campus: Tier-2 college, T [1].\n• \"sample_answer\": \"[Customise for each company]. Example for Infosys: Infosys was founded in 1981 by N.R. Narayana Murthy and 6 co-founders with $250 capital. It [2].\n• ---  ## Round 1: InfyTQ Certification Infosys requires candidates to complete InfyTQ platform certifications before appearing for interviews. Modules include Ja [3].",
+        "citationsCount": 3,
+        "timings": {
+          "retrievalMs": 25,
+          "generationMs": 20,
+          "totalMs": 100
+        }
+      },
+      {
+        "id": "qa_04",
+        "question": "How should an ECE student prepare for software interviews at Infosys?",
+        "category": "interview_experience",
+        "isOutOfKb": false,
+        "refused": false,
+        "p3": 0.3333333333333333,
+        "p5": 0.4,
+        "r3": 1,
+        "r5": 1,
+        "mrr": 0.5,
+        "judge": {
+          "faithfulnessScore": 9,
+          "answerRelevanceScore": 8,
+          "citationCorrectnessScore": 9,
+          "isHallucinated": false,
+          "rationale": "Fallback heuristic evaluation."
+        },
+        "answer": "According to the knowledge base:\n• **Tips:** - Only list skills you can discuss in an interview - Rate yourself honestly (don't claim \"Expert\" in everything) - Remove skills you learned over a we [1].\n• --- title: \"Infosys InfyTQ Interview Experience — ECE 2024\" company: \"Infosys\" role: \"Systems Engineer\" topic: \"interview_experience\" year: 2024 sourceType: \"in [2].\n• \"sample_answer\": \"I'm a final-year CSE student at XYZ college with a strong foundation in Java and web development. Over the past 2 years, I've built several pr [3].",
+        "citationsCount": 3,
+        "timings": {
+          "retrievalMs": 15,
+          "generationMs": 20,
+          "totalMs": 86
+        }
+      },
+      {
+        "id": "qa_05",
+        "question": "What is Wipro's Elite NLTH pattern?",
+        "category": "interview_experience",
+        "isOutOfKb": false,
+        "refused": false,
+        "p3": 0.6666666666666666,
+        "p5": 0.4,
+        "r3": 1,
+        "r5": 1,
+        "mrr": 1,
+        "judge": {
+          "faithfulnessScore": 9,
+          "answerRelevanceScore": 8,
+          "citationCorrectnessScore": 9,
+          "isHallucinated": false,
+          "rationale": "Fallback heuristic evaluation."
+        },
+        "answer": "According to the knowledge base:\n• **Result**: Selected as Project Engineer (3.5 LPA).  ---  ## Tips - Wipro values basic CS concepts — revise OOP, DBMS, OS. - Essay writing is important — practi [1].\n• --- title: \"Wipro NLTH Interview Experience — IT 2024\" company: \"Wipro\" role: \"Project Engineer\" topic: \"interview_experience\" year: 2024 sourceType: \"interview [2].\n• \"Wipro\",  \"Cognizant\"  ]  },  {  \"id\": 18,  \"topic\": \"Blood Relations\",  \"question\": \"A is the father of B. C is the daughter of A. D is the brother of C. E is [3].",
+        "citationsCount": 3,
+        "timings": {
+          "retrievalMs": 20,
+          "generationMs": 20,
+          "totalMs": 91
+        }
+      }
+    ]
+  }
+]

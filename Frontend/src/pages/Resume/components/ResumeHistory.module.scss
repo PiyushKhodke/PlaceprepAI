@@ -1,0 +1,258 @@
+@use '../../../styles/abstracts/variables' as v;
+@use '../../../styles/abstracts/mixins' as m;
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-6;
+  width: 100%;
+}
+
+.chartCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: v.$radius-2xl;
+  padding: v.$spacing-5;
+  box-shadow: v.$shadow-xs;
+
+  h3 {
+    margin: 0 0 1rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text);
+  }
+}
+
+.chartWrap {
+  width: 100%;
+  height: 240px;
+}
+
+.listHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: v.$spacing-4;
+
+  h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text);
+  }
+}
+
+.compareBtn {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: v.$radius-md;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all v.$transition-fast;
+
+  &:hover:not(:disabled) {
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.table {
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-3;
+}
+
+.row {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: v.$radius-xl;
+  padding: v.$spacing-4 v.$spacing-5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: v.$spacing-4;
+  transition: all v.$transition-fast;
+
+  &:hover {
+    border-color: var(--primary);
+  }
+
+  @media (max-width: 700px) {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.leftCol {
+  display: flex;
+  align-items: center;
+  gap: v.$spacing-3;
+}
+
+.checkbox {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: var(--primary);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.fileName {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.meta {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.rightCol {
+  display: flex;
+  align-items: center;
+  gap: v.$spacing-4;
+
+  @media (max-width: 700px) {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+.scorePill {
+  font-size: 1.1rem;
+  font-weight: 800;
+  font-family: v.$font-mono;
+  padding: 0.35rem 0.85rem;
+  border-radius: v.$radius-full;
+
+  &.high {
+    background: hsl(142, 71%, 45%, 0.12);
+    color: var(--success);
+    border: 1px solid hsl(142, 71%, 45%, 0.25);
+  }
+
+  &.medium {
+    background: hsl(38, 92%, 55%, 0.12);
+    color: var(--warning);
+    border: 1px solid hsl(38, 92%, 55%, 0.25);
+  }
+
+  &.low {
+    background: hsl(0, 84%, 60%, 0.12);
+    color: var(--error);
+    border: 1px solid hsl(0, 84%, 60%, 0.25);
+  }
+}
+
+.actionBtn {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 0.4rem 0.75rem;
+  border-radius: v.$radius-md;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all v.$transition-fast;
+
+  &:hover {
+    background: var(--surface-2);
+    border-color: var(--primary);
+  }
+}
+
+.deleteBtn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  padding: 0.35rem 0.5rem;
+  border-radius: v.$radius-md;
+  cursor: pointer;
+  font-size: 0.85rem;
+
+  &:hover {
+    color: var(--error);
+    background: hsl(0, 84%, 60%, 0.12);
+  }
+}
+
+/* ── Compare Modal ───────────────────────────────────────────────────────── */
+.modalBackdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  z-index: v.$z-modal;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: v.$spacing-4;
+  animation: fadeIn 0.2s ease-out;
+}
+
+.compareModal {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: v.$radius-2xl;
+  box-shadow: v.$shadow-2xl;
+  width: 100%;
+  max-width: 780px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: v.$spacing-6;
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-5;
+}
+
+.compareHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  h3 {
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text);
+  }
+}
+
+.compareGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: v.$spacing-4;
+
+  @media (max-width: 600px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.compareCard {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: v.$radius-xl;
+  padding: v.$spacing-5;
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-3;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

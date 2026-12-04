@@ -1,0 +1,37 @@
+ARAVIND SHARMA
+Bangalore, India | +91 98765 43210 | aravind.sharma@example.com
+linkedin.com/in/aravind-sharma-dev | github.com/aravind-dev
+
+EDUCATION
+B.Tech in Computer Science and Engineering | 2021 – 2025
+National Institute of Technology, Karnataka (NITK)
+CGPA: 8.75 / 10.0
+
+TECHNICAL SKILLS
+Languages: Java, JavaScript (ES6+), Python, C++, SQL
+Frameworks & Libraries: React, Node.js, Express.js, Tailwind CSS, Jest
+Databases & Cloud: MongoDB, PostgreSQL, Redis, AWS (S3, EC2), Docker, Git
+
+EXPERIENCE
+Software Engineering Intern | TechNova Solutions, Bangalore
+May 2024 – July 2024
+• Architected scalable RESTful microservices using Node.js and Express, processing 50,000+ daily student requests with 99.9% uptime.
+• Integrated Redis in-memory caching for frequent catalog queries, decreasing average API response latency by 42%.
+• Collaborated in an agile scrum team of 6 engineers; wrote unit and integration tests using Jest, boosting test coverage from 64% to 88%.
+
+PROJECTS
+PlacePrep AI — AI-Powered Campus Placement Assistant
+• Built a full-stack Retrieval-Augmented Generation (RAG) platform with MongoDB, Express, React, and Node.js.
+• Implemented hybrid search combining 384-dimensional dense vector embeddings and BM25 text index using Reciprocal Rank Fusion (RRF).
+• Engineered a real-time Server-Sent Events (SSE) streaming chat pipeline, cutting perceived LLM response latency to under 350ms.
+• Deployed Docker containers to AWS ECS with an automated GitHub Actions CI/CD pipeline.
+
+Distributed Key-Value Store with Raft Consensus
+• Implemented a fault-tolerant distributed key-value storage engine in Java with the Raft leader-election and log-replication protocol.
+• Handled concurrent network partitions and node crashes while maintaining linearizable consistency across 5 nodes.
+• Benchmarked cluster throughput to 4,200 operations per second under high write workloads.
+
+ACHIEVEMENTS & CERTIFICATIONS
+• Winner (1st place among 120 teams) in NITK Annual Hackathon 2023 for building an automated campus navigation PWA.
+• Solved 450+ Data Structures & Algorithms problems across LeetCode and Codeforces (Knight rating: 1850).
+• AWS Certified Cloud Practitioner (2024).

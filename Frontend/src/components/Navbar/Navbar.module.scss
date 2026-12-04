@@ -1,0 +1,145 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// Navbar.module.scss — Top navigation bar for the app shell
+// ─────────────────────────────────────────────────────────────────────────────
+@use '../../styles/abstracts/variables' as v;
+@use '../../styles/abstracts/mixins' as m;
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: v.$sidebar-width;
+  right: 0;
+  height: v.$navbar-height;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  @include m.flex-between;
+  padding: 0 v.$spacing-6;
+  z-index: v.$z-raised;
+  transition: left v.$transition-normal;
+  gap: v.$spacing-4;
+
+  &--collapsed { left: v.$sidebar-collapsed-width; }
+  &--full { left: 0; }
+
+  // Mobile
+  @media (max-width: #{v.$bp-lg - 1}) {
+    left: 0;
+    padding: 0 v.$spacing-4;
+  }
+}
+
+// ── Left side ─────────────────────────────────────────────────────────────────
+.left {
+  display: flex;
+  align-items: center;
+  gap: v.$spacing-4;
+}
+
+.menu-btn {
+  @include m.flex-center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: v.$radius-lg;
+  color: var(--text-secondary);
+  transition: background v.$transition-fast, color v.$transition-fast;
+
+  &:hover {
+    background: var(--surface-alt);
+    color: var(--text);
+  }
+
+  @include m.focus-ring;
+
+  svg { width: 1.25rem; height: 1.25rem; }
+
+  &--desktop {
+    display: none;
+    @include m.respond-to(lg) {
+      display: flex;
+    }
+  }
+
+  &--mobile {
+    display: flex;
+    @include m.respond-to(lg) {
+      display: none;
+    }
+  }
+}
+
+.breadcrumb {
+  font-size: v.$text-sm;
+  color: var(--text-secondary);
+  font-weight: v.$font-weight-medium;
+
+  @media (max-width: #{v.$bp-sm - 1}) {
+    display: none;
+  }
+}
+
+// ── Right side ────────────────────────────────────────────────────────────────
+.right {
+  display: flex;
+  align-items: center;
+  gap: v.$spacing-2;
+}
+
+.icon-btn {
+  @include m.flex-center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: v.$radius-lg;
+  color: var(--text-secondary);
+  transition: background v.$transition-fast, color v.$transition-fast;
+  position: relative;
+
+  &:hover {
+    background: var(--surface-alt);
+    color: var(--text);
+  }
+
+  @include m.focus-ring;
+  svg { width: 1.1rem; height: 1.1rem; }
+}
+
+.theme-toggle {
+  font-size: v.$text-base;
+  line-height: 1;
+}
+
+// ── Search ────────────────────────────────────────────────────────────────────
+.search {
+  display: none;
+
+  @include m.respond-to(md) {
+    display: flex;
+    align-items: center;
+    gap: v.$spacing-2;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: v.$radius-full;
+    padding: 0.45rem v.$spacing-4;
+    width: 280px;
+    transition: border-color v.$transition-fast, width v.$transition-normal, background v.$transition-fast;
+
+    &:focus-within {
+      background: var(--surface);
+      border-color: var(--primary);
+      width: 340px;
+    }
+
+    svg { width: 1rem; height: 1rem; color: var(--text-muted); flex-shrink: 0; }
+
+    input {
+      background: none;
+      border: none;
+      outline: none;
+      font-size: v.$text-sm;
+      color: var(--text);
+      width: 100%;
+      caret-color: var(--primary);
+
+      &::placeholder { color: var(--text-muted); }
+    }
+  }
+}
